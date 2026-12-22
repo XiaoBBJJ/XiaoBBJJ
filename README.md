@@ -1,20 +1,36 @@
-# Hi, I'm Juncheng Yang
+![Juncheng Yang — Applied AI, backend development and test automation](./header.png)
 
-I'm an MSc student in Cybersecurity at City University of Hong Kong. I build Python applications and test how they behave when something goes wrong, from a failed API call to a missing model file.
+I'm **Juncheng Yang**, an MSc student in Cybersecurity at **City University of Hong Kong**. I build Python applications and test what happens when inputs, permissions or external services break assumptions.
 
-I'm looking for software engineering, applied AI and test automation internships in Hong Kong or Shenzhen.
+**Open to internships** in Hong Kong and Shenzhen · Software engineering, applied AI and test automation
 
-## Featured project
+## Technical skills
 
-### [Indoor Finder System](https://github.com/XiaoBBJJ/Indoor_Finder_System)
+| Area | Tools and experience |
+| :--- | :--- |
+| **Programming** | C · C++ · Python · SQL |
+| **Backend & data** | FastAPI · REST APIs · PostgreSQL · SQLite |
+| **Testing** | Python unittest · FastAPI TestClient · Mocking service failures · Access control checks |
+| **Deployment & tools** | Git · Linux basics · Docker Compose · AWS EC2 |
+| **AI applications** | LLM API integration · Python plugins · Conversation context management |
+| **AI-assisted development** | Codex · Claude · DeepSeek Harness · Antigravity |
 
-A tool for finding keys and cups in uploaded photos or a webcam feed. I used YOLOv5s for object detection, OpenCV for camera input and Gradio for the interface. The project notes cover the training dataset and explain how to distinguish model output from the demo fallback.
+## Selected projects
 
-## Other projects
+### [Indoor Finder System ↗](https://github.com/XiaoBBJJ/Indoor_Finder_System) · Undergraduate capstone
 
-- **Xiaoxi · Personal project** — A QQ assistant built with AstrBot and LLM APIs. I use conversation logs to investigate incorrect replies and work on keeping context separate across conversations.
-- **SecureMed · Coursework** — A web application that connects a FastAPI backend to a diagnosis service. The API tests cover access to another patient's records and whether a failed diagnosis leaves an invalid record in the database.
+I built a demo that locates keys and cups in photos and webcam feeds. I collected and labelled **360 images** and trained a YOLOv5s detector. The [project notes](https://github.com/XiaoBBJJ/Indoor_Finder_System#readme) explain when the photo demo falls back to simulated results and how to check that the model actually ran.
 
-## Tools I use
+`YOLOv5s`  `OpenCV`  `Gradio`  `LabelImg`
 
-Python · C · C++ · FastAPI · PostgreSQL · Docker Compose · Git
+### Xiaoxi · Personal project
+
+I built a QQ assistant with Python plugins and a language model API. When the assistant confuses two people, I trace the conversation history and check which context the plugin passed to the model. One design goal is to keep private chats separate from group conversations.
+
+`Python`  `AstrBot`  `NapCat`  `LLM APIs`
+
+### SecureMed · Coursework
+
+A web app that connects patients to a course-provided diagnosis service. The API tests check two failure cases: a patient requesting someone else's record, and an upstream failure that should leave no incomplete diagnosis in the database.
+
+`FastAPI`  `PostgreSQL`  `Docker Compose`  `unittest`
