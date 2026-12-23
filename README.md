@@ -1,36 +1,53 @@
 ![Juncheng Yang — Applied AI, backend development and test automation](./header.png)
 
-I'm **Juncheng Yang**, an MSc student in Cybersecurity at **City University of Hong Kong**. I build Python applications and test what happens when inputs, permissions or external services break assumptions.
+# Hi, I'm Juncheng 👋
 
-**Open to internships** in Hong Kong and Shenzhen · Software engineering, applied AI and test automation
+I'm studying for an **MSc in Cybersecurity at City University of Hong Kong**. I build software in Python and enjoy figuring out why an application gave the wrong answer.
 
-## Technical skills
+- 🤖 **Building** · Xiaoxi, a chat assistant that keeps track of who said what in a busy conversation.
+- 🌱 **Learning** · Python backend development, automated testing and how to evaluate AI responses.
+- 📍 **Based in Shenzhen** · Open to software engineering, applied AI and test automation internships in **Hong Kong or Shenzhen**.
 
-| Area | Tools and experience |
+[Tech stack](#tech-stack)　·　[Featured projects](#featured-projects)　·　[Browse my capstone code ↗](https://github.com/XiaoBBJJ/Indoor_Finder_System)
+
+## Tech stack
+
+**Languages, backend & databases**
+
+![C, C++, Python, FastAPI, PostgreSQL and SQLite](https://skillicons.dev/icons?i=c,cpp,py,fastapi,postgres,sqlite)
+
+**Development & deployment**
+
+![Linux, Docker, Git, GitHub, AWS and VS Code](https://skillicons.dev/icons?i=linux,docker,git,github,aws,vscode)
+
+| Focus | What I've worked with |
 | :--- | :--- |
-| **Programming** | C · C++ · Python · SQL |
-| **Backend & data** | FastAPI · REST APIs · PostgreSQL · SQLite |
-| **Testing** | Python unittest · FastAPI TestClient · Mocking service failures · Access control checks |
-| **Deployment & tools** | Git · Linux basics · Docker Compose · AWS EC2 |
-| **AI applications** | LLM API integration · Python plugins · Conversation context management |
-| **AI-assisted development** | Codex · Claude · DeepSeek Harness · Antigravity |
+| AI applications | `LLM APIs` `AstrBot` `NapCat` `Conversation context` |
+| Backend & deployment | `REST APIs` `SQL` `Docker Compose` `AWS EC2` |
+| Automated testing | `unittest` `FastAPI TestClient` `Mocking` `Access control` |
+| AI coding tools | `Codex` `Claude` `DeepSeek Harness` `Antigravity` |
 
-## Selected projects
+## Featured projects
 
-### [Indoor Finder System ↗](https://github.com/XiaoBBJJ/Indoor_Finder_System) · Undergraduate capstone
+### [Indoor Finder System ↗](https://github.com/XiaoBBJJ/Indoor_Finder_System)
 
-I built a demo that locates keys and cups in photos and webcam feeds. I collected and labelled **360 images** and trained a YOLOv5s detector. The [project notes](https://github.com/XiaoBBJJ/Indoor_Finder_System#readme) explain when the photo demo falls back to simulated results and how to check that the model actually ran.
+**Undergraduate capstone**　·　`YOLOv5s` `OpenCV` `Gradio` `LabelImg`
 
-`YOLOv5s`  `OpenCV`  `Gradio`  `LabelImg`
+I collected and labelled **360 images** to train a detector that finds keys and cups in photos and webcam feeds. The photo demo can display simulated results if inference fails, so I documented how to check whether the model actually ran.
 
-### Xiaoxi · Personal project
+[View the Python app](https://github.com/XiaoBBJJ/Indoor_Finder_System/blob/main/final_integrated_system.py) · [Read the training notes](https://github.com/XiaoBBJJ/Indoor_Finder_System#training)
 
-I built a QQ assistant with Python plugins and a language model API. When the assistant confuses two people, I trace the conversation history and check which context the plugin passed to the model. One design goal is to keep private chats separate from group conversations.
+### Xiaoxi
 
-`Python`  `AstrBot`  `NapCat`  `LLM APIs`
+**Personal project**　·　`Python` `AstrBot` `NapCat` `LLM APIs`
 
-### SecureMed · Coursework
+What happens when two people in a QQ group share a display name? I trace which messages reach the model, use stable user IDs to distinguish speakers and give quoted messages priority when following a thread. I also work on keeping private conversations out of group replies.
 
-A web app that connects patients to a course-provided diagnosis service. The API tests check two failure cases: a patient requesting someone else's record, and an upstream failure that should leave no incomplete diagnosis in the database.
+### SecureMed
 
-`FastAPI`  `PostgreSQL`  `Docker Compose`  `unittest`
+**Coursework**　·　`FastAPI` `PostgreSQL` `Docker Compose` `unittest`
+
+This web app connects patients to a course-provided diagnosis service. Two API tests illustrate how I approach reliability:
+
+- **Access control** — A signed-in patient requesting another patient's record should receive `403`.
+- **Data integrity** — An invalid response from the diagnosis service should produce `502`. The test suite also checks that failed requests leave no new diagnosis records.
